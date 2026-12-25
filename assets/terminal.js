@@ -75,13 +75,13 @@ const commands = {
     neofetch: {
         description: "Show compact profile.",
         run: () => `
-            <pre>nick@web
+            <pre>user@nickyfr33ze:$
 --------
 role: IT consultant / backend tinkerer
 focus: systems, security, automation
 stack: Python, Bash, PowerShell
 site: nickyfr33ze.github.io
-status: under active construction</pre>
+status: life is a highway, always under construction</pre>
         `
     },
     clear: {
