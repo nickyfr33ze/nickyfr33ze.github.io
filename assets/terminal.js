@@ -65,7 +65,7 @@ const commands = {
         description: "Show contact links.",
         run: () => `
             <ul>
-                <li>Email: <a href="mailto:nfriesen@pm.me">nfriesen@pm.me</a></li>
+                <li>Email: <a href="mailto:nfriesen26@icloud.com">nfriesen26@icloud.com</a></li>
                 <li>LinkedIn: <a href="https://www.linkedin.com/in/nicholas-friesen-046969169/" target="_blank" rel="noreferrer">Nicholas Friesen</a></li>
                 <li>GitHub: <a href="https://github.com/nickyfr33ze" target="_blank" rel="noreferrer">github.com/nickyfr33ze</a></li>
                 <li>Username: NickyFr33ze, just about everywhere</li>
